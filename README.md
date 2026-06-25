@@ -1,6 +1,6 @@
 # Hi, I'm Manish Kumar 👋
 
-> First year ECE student at BIT Mesra, Ranchi | Building towards Indian Language AI
+> First year ECE student at BIT Mesra, Ranchi | Building towards Indian Language AI 
 
 ---
 
